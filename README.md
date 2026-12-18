@@ -1,27 +1,155 @@
-## KANG DOHUI · LAW × PRODUCT
+# 강도희 | LAW × PRODUCT
 
-법학에서 익힌 논점 정리와 근거 중심의 사고를 AI 학습 도구와 macOS 소프트웨어로 구현합니다.
+**규정과 업무 흐름을 읽고, 필요한 도구를 설계합니다.**
 
-<p><a href="https://dohui-decision-studio.kdh-reachhope.chatgpt.site"><strong>OPEN INTERACTIVE CASEBOOK ↗</strong></a> &nbsp;·&nbsp; <a href="https://blog.naver.com/dori-__-">FIELD NOTES</a></p>
+법학을 전공하고 대학에서 예산과 비교과 프로그램을 운영했습니다. 지금은 업무의 기준을 화면과 코드에 옮깁니다. 연차를 어떤 조건으로 계산하는지, 일정이 어디서 들어왔는지, AI의 답을 무엇으로 확인할 수 있는지부터 정리합니다.
 
-## SELECTED WORK
+[학력](#학력) / [경력](#경력) / [봉사와 교내 활동](#봉사와-교내-활동) / [교육](#교육) / [SKALA](#skala) / [프로젝트](#프로젝트) / [기술 활용](#기술-활용) / [작업 기록](https://blog.naver.com/dori-__-)
 
-| PROJECT | WHAT IT DOES | STACK |
+## 공개 결과물
+
+| 바로 볼 수 있는 자료 | 살펴볼 내용 |
+|:--|:--|
+| [단시간근로자 연차계산기](https://github.com/Kangdohui/annual-leave-calculator) | 계산식과 입력 조건을 웹 도구로 옮기고, 별도 확인이 필요한 경우를 구분 |
+| [Career Control](https://github.com/Kangdohui/career-control) | 비공개 Google Sheets의 일정을 불러오는 Swift macOS 메뉴 막대 앱 |
+| [AI CAMPUS](https://github.com/Kangdohui/ai-campus) | 과목과 수준에 맞춘 한국어 AI 학습 화면과 JSONL 기록 내보내기 |
+| [ESS 배터리 수명 분석](https://github.com/Kangdohui/ess-health-cycle-life) | 초기 충방전 기록으로 회귀 모델을 만들고 별도 데이터에서 오차 비교 |
+| [PokeCast](https://github.com/Kangdohui/skala-vue) | Vue 과제: 포켓몬 테마로 날씨와 화면 상호작용 표현 |
+
+## 학력
+
+**학업과 실무 흐름**
+
+`유아교육과 재학` → `법학사` → `대학 행정 및 기업 실무` → `SKALA AI 실습` → `Microsoft AI 과정 수강 중`
+
+**울산대학교 사회과학부 법학사 (2020~2024)**
+
+| 학습 영역 | 이수 과목과 과제 |
+|:--|:--|
+| 비교법 | 한국, 프랑스, 독일, 일본의 소멸시효를 **기산점과 기간**으로 나눠 비교한 팀 과제 |
+| 공법과 인권 | 헌법 I, 헌법판례강독, 행정법 I, II, 행정구제법, 현대사회와인권 |
+| 민사와 기업 | 민법총칙, 물권법, 채권법 I, II, 상법총론, 회사법, 어음수표법, 민사소송법 |
+| 노동과 형사 | 노동법 I, II, 형법총론, 형법각론, 형사소송법, 형사정책 |
+| 논증과 표현 | 법적사고와논리, 법철학, 법률영어 I, 과제세미나 I~IV, 보고서작성및발표 |
+
+**신라대학교 유아교육과 재학 (2018~2020)**
+
+## 경력
+
+| 기간 | 근무처와 역할 | 맡은 일과 결과 |
 |:--|:--|:--|
-| [AI CAMPUS](https://github.com/Kangdohui/ai-campus) | 과목 맥락에 맞춘 설명과 학습 기록을 잇는 한국어 AI 튜터 | Python |
-| [CAREER CONTROL](https://github.com/Kangdohui/career-control) | 일정과 시스템 상태를 모아 보는 macOS 메뉴 막대 앱 | Swift |
-| [ESS CYCLE LIFE](https://github.com/Kangdohui/ess-health-cycle-life) | 초기 충·방전 데이터로 배터리 수명을 살펴본 분석 | Python |
+| 2026 상반기 | 대동CMC, 인턴 | 혁신바우처와 수출바우처 사업에서 수행계획, 원가, 일정, 실적과 증빙 대조. 소상공인 경영주치의 사업 40개사 사전진단, 컨설턴트 매칭, 일정과 결과보고 관리. 취업규칙, 인사규정, 연봉제 급여규정 비교와 평가자료 정리. |
+| 2024~2025 | 울산대학교 학생지원처 취업지원팀 | 사업 예산, 결의서와 증빙 검토. 사업 종료 1주일 전 예산 재배정 요청에서 학과, 취업지원팀, 사업단, 회계팀에 필요한 서류와 처리 순서를 나눠 안내해 기간 내 집행. 4개년 운영자료와 수요조사로 취업 프로그램 기획 및 운영. **취업 역량 강화 프로그램 51명 수료, 만족도 4.90/5.** |
+| 2024 | YBM TOEIC 정기시험 총감독관 | 별도 시험 운영 업무. 감독관 배치, 방송과 시험 시간 확인, 수험자 안내, 문제지와 답안지 수량 대조 및 회수. |
+| 2020~2022 | 최상위수학학원, 프리랜서 강사 | 채점 보조에서 강사로 역할 전환. 학생이 반복해서 틀리는 유형에 맞춰 교재와 연습 문제 제작. **50점 미만 학생 4명이 90점 이상으로 향상.** |
 
-## CONTRIBUTION TRACE
+## 봉사와 교내 활동
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-customize.svg" alt="Three-dimensional map of my GitHub contributions" width="100%">
-</p>
+**봉사 6개 활동 / 총 97시간**
 
-## PERSONAL SIGNAL
+```text
+법정 모니터링 14회     █████████████████████  42시간
+어린이날 진행 보조     ██████████             20시간
+배식과 지역행사        ████████               16시간
+주간보호센터 학습지도  ███████▌               15시간
+말벗과 안부전화        █                       2시간
+복지관 환경정리        █                       2시간
+                       █ = 약 2시간
+```
 
-MBTI와 사주를 제가 선택한 아이덴티티 표식으로 두었습니다.
+- **울산지방법원 시민사법참여단:** 재판 14회 참관 후 참관표 작성.
+- **교육품질개선단 대표학생:** 설문과 집단면담으로 학생 의견을 수집. 비교과 프로그램 참여를 막는 요인을 신청 절차, 안내 위치, 홍보 시점으로 나눠 개선안 제안.
+- **늘품:** 다른 대학의 교육, 취업, 지역협력 사례를 조사하고 함께 토의. 홈페이지 정보 배치와 홍보 시기 개선 의견을 활동보고서에 정리해 학교에 전달.
 
-<p align="center">
-  <img src="./profile-assets/identity-panel.svg?v=3" alt="ESTJ 성향과 경진 사주를 표현한 개인 아이덴티티 패널" width="100%">
-</p>
+## 교육
+
+- **한국마이크로소프트 취과창업을 위한 AI 실전 프로젝트 과정 | 수강 중 (2026.12.07~2027.02.19):** Microsoft 365 협업 환경 실습. 개인 일정 관리 도구와 동네 물품 대여 팀 프로젝트 진행 중. 팀 프로젝트에서는 물품 검색, 대여 가능 여부, 관심 목록 등 필요한 기능을 정리. GitHub Copilot 웹앱 개발, Azure 배포, Power BI, Power Platform, Copilot Studio와 Azure AI는 [과정의 학습 범위](https://microsoft-edu.co.kr/)이며, 개별 실습을 모두 마쳤다는 뜻은 아닙니다.
+- **SKALA 4기 울산캠퍼스 3반 (2026.07~12):** 아래에 과목별 실습과 프로젝트를 구분해 정리.
+- **Udemy:** SQL, Python과 Git, React Router와 Redux, LangChain과 LangGraph, RAG, FastAPI와 MCP, 클라우드 배포, Kubernetes와 MLOps 학습 기록.
+- **기타:** 데이터 라벨링 30시간, 컴퓨터활용능력 1급 교육과정 99시간, 온택트 융합보안 14시간, 울산대 사무행정 및 인사 아카데미 27시간.
+
+## SKALA
+
+**수업에서 다룬 범위 → 직접 실행하거나 제출물로 남긴 실습 → 연결한 프로젝트** 순서로 정리했습니다.
+
+```mermaid
+flowchart LR
+    A["Java / MariaDB 로그인"] --> B["순수 Java 인증"]
+    B --> C["Spring Boot와 요청 검증"]
+    C --> D["JPA 게시판"]
+    D --> E["댓글, 좋아요, 검색 / Docker"]
+```
+
+| 영역 | 어디서부터 어디까지 | 실습과 적용 |
+|:--|:--|:--|
+| Java / Spring / REST API | Java와 JDBC 로그인 → 회원가입 및 인증 → Spring Boot 계층 분리와 입력 검증 → JPA 게시판 → Docker와 Swagger | Day 1~5 종합실습 보고서. MariaDB 연결과 게시글 저장 경로를 확인하고, 댓글, 좋아요, 검색이 API에서 어떻게 연결되는지 실행 화면으로 정리. |
+| Vue와 웹 화면 | 컴포넌트와 상태 → API 응답에 따른 화면 분기 | PokeCast 기상 장면과 상호작용 화면을 AI 보조로 제작하고 동작 확인. SK-NAVI에서 지도 제공사별 결과와 오류 상태를 구분하는 화면으로 확장. |
+| 데이터와 머신러닝 | 데이터 탐색 → 특징 추출 → 모델 비교 → 분리한 데이터로 평가 | AI4I 특징 생성 과제, 은행 고객 이탈 분류, 모델 개발 및 최적화 실습, ESS 수명 회귀 분석. |
+| 프롬프트와 생성형 AI | Prompt 및 Context Engineering → Transformer → sLLM 실습 → LangChain의 구조화 출력 | 프롬프트 개인과제, 사내 문서 리서치 조별보고서, AI-NOVA IT 헬프데스크 실습 자료, 배송 문의 분류와 구조화 응답 서브노트. |
+| RAG와 에이전트 | 문서 검색과 근거가 있는 응답 → 여러 평가 에이전트의 결과 취합 | Battery Intelligence 투자검토 팀 과제. 근거가 부족한 평가를 0점으로 처리하지 않고 판단 유보로 표시한 팀 결과물. |
+| 배포와 서비스 구조 | Agile 및 MSA → Docker와 Kubernetes의 Pod, Deployment, kubectl → API 제공과 도구 연동 | Agile+MSA 개인과조별과제, Kubernetes 실습 자료, FastAPI 및 스트리밍과 MCP 제출용 산출물. |
+
+## 프로젝트
+
+### SKALA PORTAL / 팀, PO 및 PM
+
+교육생이 수업 링크, 공지, 식단을 각각 찾아야 했습니다. 3인 팀에서 홈 화면의 정보 배치와 사용자 흐름을 설계하고, 각자 만든 페이지를 합칠 때 메뉴 연결과 사용 안내를 검수했습니다. 로컬 네트워크에서 필요한 정보를 한 화면에 모은 포털을 운영했습니다.
+
+### SK-NAVI / 지도 비교
+
+Kakao, NAVER, TMAP의 결과를 한 화면에서 비교하려면 응답이 없는 이유부터 구분해야 했습니다. **정상, 검색 결과 없음, 서비스 이용 불가, 오류**를 별도 상태로 정하고 화면과 API 응답을 대조했습니다. 최종 발표본의 Vue 화면과 NestJS 백엔드에서 정상, 빈 결과, 장애가 서로 다른 안내로 표시되는지 확인했습니다. 코드 구현과 테스트에는 AI 도구를 함께 사용했습니다.
+
+### ZeroBaek / SKALA 최종 팀 프로젝트
+
+**내 역할:** Vue 화면과 분석 결과를 검토하는 흐름 설계 및 구현 참여.  
+**팀 결과:** 설계 분석과 정적 분석을 한 흐름에 묶고, 설계 문서의 규칙을 관련 API와 코드에 연결. 분석 도구를 교체하거나 추가할 수 있도록 공통 출력 형식을 사용하고, VS Code에서 원본과 수정 제안을 비교할 수 있도록 연동.
+
+### Career Control / 개인 프로젝트
+
+- **[공개 macOS 버전](https://github.com/Kangdohui/career-control):** 일정과 메모를 메뉴 막대에서 확인. 시트를 공개해야 조회할 수 있던 방식을 Google 로그인 기반으로 바꿔 비공개 시트도 읽을 수 있도록 구성.
+- **웹 버전, 개발 중:** React와 TypeScript로 화면, API, 백그라운드 작업을 한 작업 폴더 안에서 분리. 범위와 완료 기준을 문서로 정하고 Codex가 단계별로 이를 참조하도록 구성. 메모에서 추출한 일정은 승인 후 저장하도록 설계. 모의 환경에서 확인한 결과와 실제 계정 연동은 구분.
+
+### AI CAMPUS / 개인 프로젝트
+
+[Streamlit 앱](https://github.com/Kangdohui/ai-campus)에서 과목과 수준을 고르면 학습 전략을 달리 제안하도록 구성했습니다. 설명 화면뿐 아니라 학습 기록을 JSONL로 내보내 다시 확인할 수 있게 했습니다.
+
+### ESS 배터리 수명 분석 / SKALA 데이터 프로젝트
+
+[분석 코드와 보고서](https://github.com/Kangdohui/ess-health-cycle-life). 첫 100회의 충방전 데이터에서 특징을 만들고, 모델 선택에 쓰지 않은 배치로 평가했습니다. 평균 절대 백분율 오차는 다음과 같았습니다. 전후 개선율이 아니라 서로 다른 시험 데이터의 결과이며, 오차가 큰 짧은 수명 구간을 별도로 살폈습니다.
+
+```text
+별도 시험 데이터의 평균 절대 백분율 오차 (낮을수록 좋음)
+Batch 2  █████████████  25.96%
+Batch 3  ███████        14.39%
+         █ = 약 2%p
+```
+
+### 단시간근로자 연차계산기 / 개인 프로젝트
+
+[계산기 코드와 근거](https://github.com/Kangdohui/annual-leave-calculator). 통상근로자 연차일수와 주 소정근로시간을 입력하면 연차 시간을 환산하도록 만들었습니다. 계산식과 반올림이 아닌 올림 기준을 표시하고, 적용 여부를 별도로 확인해야 하는 경우를 안내했습니다.
+
+### 오늘 뭐먹냉 / 팀, PM
+
+팀장, 총무, PM 역할로 제안서 작업을 여섯 차례 진행했습니다.
+
+## 기술 활용
+
+| 기술 | 해본 일 |
+|:--|:--|
+| Excel, Google Sheets, Forms, 한글, PowerPoint | 운영 실적과 예산 대조, 누락 증빙 점검, 수요와 만족도 조사, 결의서 예시와 매뉴얼, 결과보고 및 발표자료 작성 |
+| HTML, CSS, JavaScript, Vue 3 | 입력 화면과 계산 도구 구성, 메뉴 및 화면 전환 설계, 빈 결과와 오류 안내 구분 |
+| React, TypeScript, Swift | 진행 중인 웹 일정 관리 화면과 데이터 흐름 구성, macOS 메뉴 막대 앱 제작 |
+| Java, Spring Boot, JPA, MariaDB | 실습에서 API 입력과 응답 구조 설계, 인증 요청 흐름 추적, 게시판 저장과 조회 확인 |
+| Python, pandas, scikit-learn, SQL | 데이터 정리와 집계, 분류와 회귀 모델 비교, 평가 데이터 분리, 오차 시각화 |
+| FastAPI, 외부 API, Docker, Kubernetes | API 응답 검사, 기능별 실패 상태 분리, 실습 앱 컨테이너 실행과 기본 배포 확인 |
+| Streamlit, LangChain, RAG, JSONL | 학습 화면 구성, 문의 분류와 구조화 응답, 답변 근거 점검, 기록 내보내기 |
+| Git, GitHub, VS Code, Codex | 변경 이력 확인, 문서로 범위와 완료 기준 정의, AI 보조 구현물 검토와 회귀 검증 |
+
+<details>
+<summary>기여 그래프와 개인 소개</summary>
+
+<img src="./profile-3d-contrib/profile-customize.svg" alt="GitHub 기여 기록 지도" width="100%">
+
+<img src="./profile-assets/identity-panel.svg?v=3" alt="개인 아이덴티티 패널" width="100%">
+
+</details>
