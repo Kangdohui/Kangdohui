@@ -130,12 +130,3 @@ Batch 3  ███████        14.39%
 | FastAPI, 외부 API, Docker, Kubernetes | API 응답 검사, 기능별 실패 상태 분리, 실습 앱 컨테이너 실행과 기본 배포 확인 |
 | Streamlit, LangChain, RAG, JSONL | 학습 화면 구성, 문의 분류와 구조화 응답, 답변 근거 점검, 기록 내보내기 |
 | Git, GitHub, VS Code, Codex | 변경 이력 확인, 문서로 범위와 완료 기준 정의, AI 보조 구현물 검토와 회귀 검증 |
-
-<details>
-<summary>기여 그래프와 개인 소개</summary>
-
-<img src="./profile-3d-contrib/profile-customize.svg" alt="GitHub 기여 기록 지도" width="100%">
-
-<img src="./profile-assets/identity-panel.svg?v=3" alt="개인 아이덴티티 패널" width="100%">
-
-</details>
