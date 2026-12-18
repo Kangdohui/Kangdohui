@@ -1,20 +1,6 @@
-# 강도희 | LAW × PRODUCT
+# 강도희 | ESTJ
 
 **규정과 업무 흐름을 읽고, 필요한 도구를 설계합니다.**
-
-법학을 전공하고 대학에서 예산과 비교과 프로그램을 운영했습니다. 지금은 업무의 기준을 화면과 코드에 옮깁니다. 연차를 어떤 조건으로 계산하는지, 일정이 어디서 들어왔는지, AI의 답을 무엇으로 확인할 수 있는지부터 정리합니다.
-
-[학력](#학력) / [경력](#경력) / [봉사와 교내 활동](#봉사와-교내-활동) / [교육](#교육) / [SKALA](#skala) / [프로젝트](#프로젝트) / [기술 활용](#기술-활용) / [작업 기록](https://blog.naver.com/dori-__-)
-
-## 공개 결과물
-
-| 바로 볼 수 있는 자료 | 살펴볼 내용 |
-|:--|:--|
-| [단시간근로자 연차계산기](https://github.com/Kangdohui/annual-leave-calculator) | 계산식과 입력 조건을 웹 도구로 옮기고, 별도 확인이 필요한 경우를 구분 |
-| [Career Control](https://github.com/Kangdohui/career-control) | 비공개 Google Sheets의 일정을 불러오는 Swift macOS 메뉴 막대 앱 |
-| [AI CAMPUS](https://github.com/Kangdohui/ai-campus) | 과목과 수준에 맞춘 한국어 AI 학습 화면과 JSONL 기록 내보내기 |
-| [ESS 배터리 수명 분석](https://github.com/Kangdohui/ess-health-cycle-life) | 초기 충방전 기록으로 회귀 모델을 만들고 별도 데이터에서 오차 비교 |
-| [PokeCast](https://github.com/Kangdohui/skala-vue) | Vue 과제: 포켓몬 테마로 날씨와 화면 상호작용 표현 |
 
 ## 학력
 
